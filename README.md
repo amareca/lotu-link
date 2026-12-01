@@ -1,5 +1,7 @@
 # LOTU Link
 
+**Español** | [English](README.en.md)
+
 [![Release](https://img.shields.io/badge/release-v0.1.0-8dc63f?style=flat-square)](https://github.com/amareca/lotu-link/releases/tag/v0.1.0)
 [![Plataforma](https://img.shields.io/badge/plataforma-Windows%2010%2F11-0078D6?style=flat-square&logo=windows11&logoColor=white)](#requisitos)
 [![Tauri](https://img.shields.io/badge/Tauri-2-24C8DB?style=flat-square&logo=tauri&logoColor=white)](https://tauri.app)
